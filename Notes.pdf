@@ -1,0 +1,72 @@
+DOM notes
+-How can u connect ur JavaScript?:
+    -You can do inline js but its ** not recomended **
+    -You can do internal JS on the bottom of the body before you close the body ** not recomended **
+    -External JS where its in a Js file 
+        -You link the scrip with a SCRIPT header that must provide the js file name => <script src="example.jx"></script>
+-How to select things in html file?:
+    -document.querySelector("<tag or class or id>").innerHTML = "......"
+    -if you have multiple lets say h1 tages and you use the querySelector then itll affect all
+        -the second h1 element will be ignored
+    -document.getElementsByTageName("<tag>")
+        -This will return an array of them 
+        -to get a specific data in array its just an index u need to specify
+        -document.getElementsByTageName("<Tag>")[index]
+    -document.getElementsByClassName("<Class Name>")
+    -document.getElementById("<idName>")
+        -Shouldnt return an array since ID is a specific cant be many(HTML Basics)
+    -document.querySelectorAll("")
+        -Returns all i thin **Check online for this NOT TOO SURE**
+-Add class:
+    -document.querySelector().classList.<add/remove/toggle>();
+-select Attributes:
+    document.querySelector().<getAttribute/setAttribute>();
+-Types of websites:
+    Static Website: Nothing will change
+    Dynamic Wesbite: will change based on the users needs
+
+CHALLENGE:
+dog to human age CHALLENGE
+
+JavaScript Notes:
+-functions:
+    EX: function <function name>(){
+
+    }
+    <functionName> => {} (If u dont need use the parameters dont include if not needed)
+    or <functionName> => () =>{} (If u need to use the parameters)
+    EX: <function name>();
+Operators:
+    - equal: === (every single letter must be the EXACT same for a true)
+    - not equal: !==
+
+
+Assignment:
+1- Create a website where you ask the user to enter a string and display the string in reverse. 
+
+You need a index.html, style.css ( if you put any css ), and index.js where you will have your reverse function.
+
+please notice, you are not allow to use jQuery for this assignment.
+
+ 
+
+2- Create a website where you ask the user to enter a series of numbers and print if its a palindrome or not. 
+
+You need a index.html, style.css ( if you put any css ), and index.js where you will have your palindrome function.
+
+please notice, you are not allow to use jQuery for this assignment.
+
+ 
+
+3- Create a website where you ask the user what is the subtotal of the bill, percentage of tip they would like to give to the waiters and display the total amount to be paid including the tip.
+
+You need a index.html, style.css ( if you put any css ), and index.js where you will have your calculation function.
+
+please notice, you are not allow to use jQuery for this assignment.
+
+ 
+
+you can have one index.html, style.css and index.js for all three questions if you know how to do it.
+
+Please submit all the files in order ( by folder ) in a zip file. Provide your github repo link and github URL.
+
